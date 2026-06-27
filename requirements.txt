@@ -1,0 +1,2 @@
+# This project uses only the Python standard library (random, json, time).
+# No external dependencies are required. Python 3.x is sufficient.
